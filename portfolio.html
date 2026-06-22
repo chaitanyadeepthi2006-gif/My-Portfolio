@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=display-width,initial-scale=1.0">
+        <style>
+.home-page {
+    background-image: url("https://img.magnific.com/free-photo/abstract-luxury-gradient-blue-background-smooth-dark-blue-with-black-vignette-studio-banner_1258-54587.jpg?semt=ais_hybrid&w=740&q=80");
+    height: 100vh;
+    background-size: cover;
+}
+.header {
+    display:flex;
+    flex-direction: row;
+    padding: 25px;
+    background-size: cover;
+    background-image: url("https://img.magnific.com/free-photo/abstract-luxury-gradient-blue-background-smooth-dark-blue-with-black-vignette-studio-banner_1258-54587.jpg?semt=ais_hybrid&w=740&q=80");
+}
+.header-heading {
+    margin-right: 50px;
+    color: white;
+    font-size: 40px;
+    width: 500px;
+    font-family:"Trebuchet MS",Arial,sans-serif;
+}
+.header-paragraph {
+    margin-right: 100px;
+    color: white;
+    font-size: 20px;
+    font-family: "Trebuchet MS",Arial,sans-serif;
+
+}
+.header-paragraph:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+.home {
+    text-align: center;
+    padding: 100px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+.home-heading {
+    color: navy;
+    font-family: "Trebuchet MS",Arial,sans-serif;
+}
+.home-paragraph {
+    color: navy;
+    font-family: "Trebuchet MS",Arial,sans-serif;
+}
+.about {
+    background-image: url("https://img.magnific.com/free-photo/abstract-luxury-gradient-blue-background-smooth-dark-blue-with-black-vignette-studio-banner_1258-54587.jpg?semt=ais_hybrid&w=740&q=80");
+    text-align: center;
+    height: 120vh;
+    padding: 50px;
+    background-size: cover;
+}
+.inner {
+    background-image: url("https://i.pinimg.com/736x/bf/2d/ca/bf2dca7ebf1ed468d3d7de578c41897e.jpg");
+    margin: 30px;
+    padding: 80px;
+    border-radius: 10px;
+    background-size: cover;
+}
+.about-heading {
+    color: navy;
+    font-family:"Trebuchet MS",Arial,sans-serif ;
+}
+.about-paragraph {
+    font-family:"Trebuchet MS",Arial,sans-serif;
+    color: navy;
+}
+.button {
+    background-image: url("https://img.magnific.com/free-photo/abstract-luxury-gradient-blue-background-smooth-dark-blue-with-black-vignette-studio-banner_1258-54587.jpg?semt=ais_hybrid&w=740&q=80");
+    color: white;
+    background-size: cover;
+    margin-right: 600px;
+    margin-top: 50px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+}
+.button:hover {
+    background-image: url("https://i.pinimg.com/736x/bf/2d/ca/bf2dca7ebf1ed468d3d7de578c41897e.jpg");
+    color: navy;
+    background-size: cover;
+}
+.skill-heading {
+    color: navy;
+    font-family: "Trebuchet MS",Arial,sans-serif;
+}
+.skills {
+    display: flex;
+    flex-direction: row;
+    margin-right: 30px;
+    justify-content: center;
+}
+.skill {
+    background-color: white;
+    width: 200px;
+    margin-right: 20px;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.skill:hover {
+    box-shadow: 5px 5px 10px black;
+}
+.skill-paragraph {
+    color: navy;
+    font-family: "Trebuchet MS",Arial,sans-serif;
+}
+.project {
+    color: navy;
+    font-family: "Trebuchet MS"Arial,sans-serif;
+}
+.project-card {
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 10px;
+    width: 500px;
+    padding: 10px;
+}
+.project-card:hover {
+    box-shadow: 5px 5px 10px black;
+}
+.project-card-heading {
+    font-family: "Trebuchet MS"Arial,sans-serif;
+    color: navy; 
+    font-size: 24px;
+    text-decoration: underline;   
+}
+.project-card-paragraph {
+    font-family: "Trebuchet MS"Arial,sans-serif;
+    color: navy;
+    font-size: 16px;
+}
+.project-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contact-heading {
+    color: navy;
+    font-family: "Trebuchet MS"Arial,sans-serif;
+    text-decoration: underline;
+}
+.contact-paragraph {
+    color: navy;
+    font-family: "Trebuchet MS"Arial,sans-serif;
+}
+
+    </style>
+</head>
+    <body>
+        <div>
+            <div class="home-page" id="sectionhome">  
+            <div class="header">
+                <h1 class="header-heading">My Portfolio</h1>
+                <p class="header-paragraph" onclick="display('sectionhome')">Home</p>
+                <p class="header-paragraph" onclick="display('sectionabout')">About</p>
+                <p class="header-paragraph" onclick="display('sectionskills')">Skills</p>
+                <p class="header-paragraph" onclick="display('sectionprojects')">Projects</p>
+                <p class="header-paragraph" onclick="display('sectioncontact')">Contact</p>
+                </div>
+                <div class="home" >
+                <p class="home-paragraph">I'm</p>
+                <h1 class="home-heading">Puttha Chaitanya Deepthi</h1>
+                <p class="home-paragraph">Web Developer|Python Programmer</p>
+                </div>
+            </div> 
+            <div class="about" id="sectionabout">
+                <div class="inner">
+                    <h1 class="about-heading">About Me</h1>
+                    <p class="about-paragraph">I am a B.Tech third year student passionate about web develepment and Python programming.</p>
+                    <button class="button" onclick="display('sectionhome')">back</button>
+                </div>
+            </div>
+            <div class="about" id="sectionskills">
+                <div class="inner">
+                    <h1 class="skill-heading">Skills</h1>
+                    <div class="skills">
+                        <div class="skill">
+                            <p class="skill-paragraph">HTML</p>
+                        </div>
+                        <div class="skill">
+                            <p class="skill-paragraph">CSS</p>
+                        </div>
+                        <div class="skill">
+                            <p class="skill-paragraph">Python</p>
+                        </div>
+                    </div>
+                    <div class="skills">
+                        <div class="skill">
+                            <p class="skill-paragraph">SQL</p>
+                        </div>
+                        <div class="skill">
+                            <p class="skill-paragraph">JavaScript</p>
+                        </div>
+                    </div>
+                    <button class="button" onclick="display('sectionhome')">back</button>
+                </div>
+            </div>
+            <div class="about" id="sectionprojects">
+                <div class="inner">
+                    <div class="project-page">
+                        <h1 class="project">Projects</h1>
+                        <div class="project-card">
+                            <h1 class="project-card-heading">Quiz Application</h1>
+                            <p class="project-card-paragraph">Interactive python quiz application</p>
+                            <a href="https://github.com/chaitanyadeepthi2006-gif/Mini-Python-Project">view project</a>
+                        </div>
+                        <div class="project-card">
+                            <h1 class="project-card-heading">Tourism Website</h1>
+                            <p class="project-card-paragraph">Designed using HTML and CSS</p>
+                            <a href="tourism.html">view project</a>
+                        </div>
+                        <div class="project-card">
+                            <h1 class="project-card-heading">My Portfolio</h1>
+                            <p class="project-card-paragraph">designed using HTML and CSS</p>
+                            <a href="portfolio.html">view project</a>
+                        </div>
+                    </div>
+                    <button class="button" onclick="display('sectionhome')">back</button>
+                </div>
+            </div>
+            <div class="about" id="sectioncontact">
+                <div class="inner">
+                    <h1 class="contact-heading">Contact</h1>
+                    <p class="contact-paragraph">Email:chaitanyadeepthi2006@gmail.com</p>
+                    <p class="contact-paragraph">Phone:9876543210</p>
+                    <p class="contact-paragraph">Github:
+                        <a href="https://github.com/chaitanyadeepthi2006-gif">github.com/chaitanyadeepthi2006</a>
+                    </p>
+                    <p class="contact-paragraph">Linkedin:
+                        <a href="https://www.linkedin.com/in/chaitanya-deepthi-puttha-349803401/">Linkedin.com/in/chaitanya-deepthi-puttha</a>
+                    </p>
+                    <p class="contact-paragraph">Leetcode:
+                        <a href="https://leetcode.com/u/chaitanyadeepthi_411">leetcode.com/u/chaitanyadeepthi_411</a>
+                    </p>
+                    <button class=" button" onclick="display('sectionhome')">back</button>
+                </div>
+            </div>
+        </div>
+       <script type="text/javascript" src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"></script> 
+    </body>  
+</html>
