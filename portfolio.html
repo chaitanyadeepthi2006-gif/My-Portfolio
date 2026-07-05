@@ -1,11 +1,8 @@
 <!DOCTYPE html>
 <html>
     <head>
-         <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
-    <meta charset="UTF-8">
+        <title>My Portfolio</title>
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=display-width,initial-scale=1.0">
         <style>
 .home-page {
@@ -55,17 +52,24 @@
 }
 .about {
     background-image: url("https://img.magnific.com/free-photo/abstract-luxury-gradient-blue-background-smooth-dark-blue-with-black-vignette-studio-banner_1258-54587.jpg?semt=ais_hybrid&w=740&q=80");
-    text-align: center;
-    height: 120vh;
-    padding: 50px;
     background-size: cover;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
 }
 .inner {
     background-image: url("https://i.pinimg.com/736x/bf/2d/ca/bf2dca7ebf1ed468d3d7de578c41897e.jpg");
-    margin: 30px;
-    padding: 80px;
-    border-radius: 10px;
     background-size: cover;
+    border-radius: 10px;
+    margin: 80px;
+    width: 600px;
+    padding: 100px;
+    text-align: center;
+    box-shadow: 0px 0px 10px black;
 }
 .about-heading {
     color: navy;
@@ -75,20 +79,6 @@
     font-family:"Trebuchet MS",Arial,sans-serif;
     color: navy;
 }
-.button {
-    background-image: url("https://img.magnific.com/free-photo/abstract-luxury-gradient-blue-background-smooth-dark-blue-with-black-vignette-studio-banner_1258-54587.jpg?semt=ais_hybrid&w=740&q=80");
-    color: white;
-    background-size: cover;
-    margin-right: 600px;
-    margin-top: 50px;
-    margin-bottom: 5px;
-    border-radius: 10px;
-}
-.button:hover {
-    background-image: url("https://i.pinimg.com/736x/bf/2d/ca/bf2dca7ebf1ed468d3d7de578c41897e.jpg");
-    color: navy;
-    background-size: cover;
-}
 .skill-heading {
     color: navy;
     font-family: "Trebuchet MS",Arial,sans-serif;
@@ -96,8 +86,8 @@
 .skills {
     display: flex;
     flex-direction: row;
-    margin-right: 30px;
     justify-content: center;
+    flex-wrap: wrap;
 }
 .skill {
     background-color: white;
@@ -108,34 +98,41 @@
     border-radius: 10px;
 }
 .skill:hover {
-    box-shadow: 5px 5px 10px black;
+    box-shadow: 0px 0px 10px black;
 }
 .skill-paragraph {
     color: navy;
+    display: inline-block;
+    padding: 10px;
+    cursor: pointer;
     font-family: "Trebuchet MS",Arial,sans-serif;
+}
+.skill-paragraph:active {
+    border-bottom:2px solid navy;
 }
 .project {
     color: navy;
-    font-family: "Trebuchet MS"Arial,sans-serif;
+    font-family: "Trebuchet MS",Arial,sans-serif;
 }
 .project-card {
     background-color: white;
     border-radius: 10px;
     margin-top: 10px;
-    width: 500px;
+    width: 90%;
+    max-width: 500px;
     padding: 10px;
 }
 .project-card:hover {
-    box-shadow: 5px 5px 10px black;
+    box-shadow: 0px 0px 10px black;
 }
 .project-card-heading {
-    font-family: "Trebuchet MS"Arial,sans-serif;
+    font-family: "Trebuchet MS",Arial,sans-serif;
     color: navy; 
     font-size: 24px;
     text-decoration: underline;   
 }
 .project-card-paragraph {
-    font-family: "Trebuchet MS"Arial,sans-serif;
+    font-family: "Trebuchet MS",Arial,sans-serif;
     color: navy;
     font-size: 16px;
 }
@@ -147,26 +144,44 @@
 }
 .contact-heading {
     color: navy;
-    font-family: "Trebuchet MS"Arial,sans-serif;
+    font-family: "Trebuchet MS",Arial,sans-serif;
     text-decoration: underline;
 }
 .contact-paragraph {
     color: navy;
-    font-family: "Trebuchet MS"Arial,sans-serif;
+    font-family: "Trebuchet MS",Arial,sans-serif;
 }
-
+.inner-resume {
+    background-color: white;
+    padding: 100px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px black;
+    margin: 100px;
+}
+.resume-heading {
+    color: navy;
+    font-family: "Trebuchet MS",Arial,sans-serif;
+    border-bottom: 1px solid;
+    border-color: navy;
+}
+.resume-paragraph {
+    font-family: "Trebuchet MS",Arial,sans-serif;
+}
+.unordered-list {
+    list-style-type: circle;
+}
     </style>
 </head>
     <body>
-        <div>
-            <div class="home-page" id="sectionhome">  
+        <div class="home-page" id="sectionhome"  >  
             <div class="header">
                 <h1 class="header-heading">My Portfolio</h1>
-                <p class="header-paragraph" onclick="display('sectionhome')">Home</p>
-                <p class="header-paragraph" onclick="display('sectionabout')">About</p>
-                <p class="header-paragraph" onclick="display('sectionskills')">Skills</p>
-                <p class="header-paragraph" onclick="display('sectionprojects')">Projects</p>
-                <p class="header-paragraph" onclick="display('sectioncontact')">Contact</p>
+                <p><a href="#sectionhome" class="header-paragraph">Home</a> </p>
+                <p><a href="#sectionabout" class="header-paragraph">About</a> </p>
+                <p><a href="#sectionresume" class="header-paragraph">Resume</a> </p>
+                <p><a href="#sectionskills" class="header-paragraph">Skills</a> </p>
+                <p><a href="#sectionprojects" class="header-paragraph">Projects</a> </p>
+                <p><a href="#sectioncontact" class="header-paragraph">Contact</a> </p>
                 </div>
                 <div class="home" >
                 <p class="home-paragraph">I'm</p>
@@ -178,8 +193,58 @@
                 <div class="inner">
                     <h1 class="about-heading">About Me</h1>
                     <p class="about-paragraph">I am a B.Tech third-year student with a deep passion for web development and Python programming. I love building interactive web experiences and solving complex programming challenges.
-Building on the foundations laid out in my portfolio.html file, I strive to combine creative design with robust functionality.</p>
-                    <button class="button" onclick="display('sectionhome')">back</button>
+                   Building on the foundations laid out in my portfolio.html file, I strive to combine creative design with robust functionality.</p>
+                </div>
+            </div>
+            <div class="about" id="sectionresume">
+                <div class="inner-resume">
+                    <h1 class="resume-heading">PUTTHA CHAITANYA DEEPTHI</h1>
+
+                    <div class="contact">
+                        <p class="resume-paragraph">Email: chaitanyadeepthi2006@gmail.com</p>
+                        <p class="resume-paragraph">Phone: +91 9876543210</p>
+                        <p class="resume-paragraph">GitHub: github.com/chaitanyadeepthi2006-gif</p>
+                        <p class="resume-paragraph">LinkedIn: linkedin.com/in/chaitanya-deepthi-puttha</p>
+                    </div>
+
+                    <h2 class="resume-heading">Career Objective</h2>
+                    <p class="resume-paragraph">
+                        Motivated B.Tech student with a strong interest in Web Development and Python Programming.
+                    </p>
+
+                    <h2 class="resume-heading">Education</h2>
+                    <p class="resume-paragraph"> <strong>B.Tech (3rd Year)</strong><br>
+                    Annamacharya University</p>
+
+                    <h2 class="resume-heading">Technical Skills</h2>
+                    <ul class="resume-paragraph unordered-list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>SQL</li>
+                        <li>Git & GitHub</li>
+                    </ul>
+
+                    <h2 class="resume-heading">Projects</h2>
+                    <ul class="resume-paragraph unordered-list">
+                        <li>Portfolio Website</li>
+                        <li>Quiz Application</li>
+                        <li>Tourism Website</li>
+                    </ul>
+
+                    <h2 class="resume-heading">Strengths</h2>
+                    <ul class="resume-paragraph unordered-list">
+                        <li>Problem Solving</li>
+                        <li>Quick Learner</li>
+                        <li>Teamwork</li>
+                    </ul>
+
+                    <h2 class="resume-heading">Languages</h2>
+                    <ul class="resume-paragraph unordered-list">
+                        <li>English</li>
+                        <li>Telugu</li>
+                    </ul>
                 </div>
             </div>
             <div class="about" id="sectionskills">
@@ -204,7 +269,6 @@ Building on the foundations laid out in my portfolio.html file, I strive to comb
                             <p class="skill-paragraph">JavaScript</p>
                         </div>
                     </div>
-                    <button class="button" onclick="display('sectionhome')">back</button>
                 </div>
             </div>
             <div class="about" id="sectionprojects">
@@ -214,12 +278,12 @@ Building on the foundations laid out in my portfolio.html file, I strive to comb
                         <div class="project-card">
                             <h1 class="project-card-heading">Quiz Application</h1>
                             <p class="project-card-paragraph">Interactive python quiz application</p>
-                            <a href="https://github.com/chaitanyadeepthi2006-gif/Mini-Python-Project">view project</a>
+                            <a href="https://github.com/chaitanyadeepthi2006-gif/Mini-Python-Project" target="_blank">view project</a>
                         </div>
                         <div class="project-card">
                             <h1 class="project-card-heading">Tourism Website</h1>
                             <p class="project-card-paragraph">Designed using HTML and CSS</p>
-                            <a href="tourism.html">view project</a>
+                            <a href="tourism.html" target="_blank">view project</a>
                         </div>
                         <div class="project-card">
                             <h1 class="project-card-heading">My Portfolio</h1>
@@ -227,7 +291,6 @@ Building on the foundations laid out in my portfolio.html file, I strive to comb
                             <a href="portfolio.html">view project</a>
                         </div>
                     </div>
-                    <button class="button" onclick="display('sectionhome')">back</button>
                 </div>
             </div>
             <div class="about" id="sectioncontact">
@@ -236,18 +299,15 @@ Building on the foundations laid out in my portfolio.html file, I strive to comb
                     <p class="contact-paragraph">Email:chaitanyadeepthi2006@gmail.com</p>
                     <p class="contact-paragraph">Phone:9876543210</p>
                     <p class="contact-paragraph">Github:
-                        <a href="https://github.com/chaitanyadeepthi2006-gif">github.com/chaitanyadeepthi2006</a>
+                        <a href="https://github.com/chaitanyadeepthi2006-gif" target="_blank">github.com/chaitanyadeepthi2006</a>
                     </p>
                     <p class="contact-paragraph">Linkedin:
-                        <a href="https://www.linkedin.com/in/chaitanya-deepthi-puttha-349803401/">Linkedin.com/in/chaitanya-deepthi-puttha</a>
+                        <a href="https://www.linkedin.com/in/chaitanya-deepthi-puttha-349803401/" target="_blank">Linkedin.com/in/chaitanya-deepthi-puttha</a>
                     </p>
                     <p class="contact-paragraph">Leetcode:
-                        <a href="https://leetcode.com/u/chaitanyadeepthi_411">leetcode.com/u/chaitanyadeepthi_411</a>
+                        <a href="https://leetcode.com/u/chaitanyadeepthi_411" target="_blank">leetcode.com/u/chaitanyadeepthi_411</a>
                     </p>
-                    <button class=" button" onclick="display('sectionhome')">back</button>
                 </div>
             </div>
-        </div>
-       <script type="text/javascript" src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"></script> 
     </body>  
 </html>
