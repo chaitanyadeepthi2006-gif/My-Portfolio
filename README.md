@@ -24,11 +24,11 @@ A responsive personal portfolio website built with HTML, CSS, Bootstrap, and Jav
    git clone https://github.com/chaitanyadeepthi2006-gif/My-Portfolio.git
    cd My-Portfolio
    ```
-2. Open `portfolio.html` in any web browser.
+2. Open `index.html` in any web browser.
 
 ## Repository Structure
 
-- `portfolio.html` — Main portfolio webpage
+- `index.html` — Main portfolio webpage
 
 ## Author
 
